@@ -4,6 +4,9 @@ View and export the characters and bosses of **God of War III Remastered** on yo
 
 [YouTube](https://www.youtube.com/@jpthehero) | [Discord](https://discord.gg/uBTutBA8VX)
 
+## [![God of War 3 Model Viewer & Exporter | How to Use (Tutorial)](images/ModelViewer.jpg)](https://youtu.be/XMgS4Pv2khI)
+
+
 ![The Model Viewer with numbers on every area](images/overview.jpg)
 
 - Kratos and all his outfits, the bosses, and the other characters: 166 models
